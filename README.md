@@ -10,6 +10,8 @@
 
 ## Screenshots and architecture
 
+**I am sure:** The static project overview is in `docs/index.html` and is intended for [ShopLedger on GitHub Pages](https://aman13600.github.io/ShopLedger/) after Pages is enabled to publish `main` from `/docs`; this site will not execute the Node/Express API.
+
 ![GST audit screenshot supplied with the reported issue](docs/screenshots/01-gst-audit-reported-before-fix.png)
 
 **I am sure:** This supplied screenshot shows the GST mismatch report before the invoice fix; it is retained as a reproduction artifact, not as evidence of the corrected screen. Only this supplied screenshot is included as an image asset; the Order History and stock fixes are evidenced by regression tests below.
